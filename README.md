@@ -51,7 +51,7 @@ I'm passionate about transforming data into actionable insights through visualiz
 ## 🎓 Education
 
 **Southern New Hampshire University**
-- B.S. in Data Analytics *(In Progress)*
+- B.S. in Computer Science *(In Progress)*
 
 **Correlation One**
 - Data Analytics Certificate (2025)
